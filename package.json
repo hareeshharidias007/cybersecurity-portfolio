@@ -1,0 +1,11 @@
+{
+  "name": "hareesh-haridas-cybersecurity-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static cybersecurity portfolio with a simulated threat map and interactive terminal.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/check.mjs"
+  }
+}
